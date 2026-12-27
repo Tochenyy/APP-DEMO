@@ -1,0 +1,6 @@
+{
+  "name": "The Tiebreaker",
+  "description": "A standalone, offline-capable decision analysis workbench using deterministic templates and optional local heuristic scoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
